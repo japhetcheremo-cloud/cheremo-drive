@@ -41,10 +41,16 @@ func _ready() -> void:
 
 	traffic = TrafficManager.new()
 	add_child(traffic)
-	var traffic_count := 10 if GameManager.current_mode == GameManager.GameMode.TRAFFIC else 5
-	if int(SaveManager.data["settings"].get("graphics_quality", 1)) == 0:
+	var traffic_count := 10 if GameManager.current_mode == GameManager.GameMode.TRAFFIC else 6
+	var q := int(SaveManager.data["settings"].get("graphics_quality", 1))
+	if q == 0:
 		traffic_count = mini(traffic_count, 4)
-	traffic.spawn_traffic(traffic_count, vehicle)
+	traffic.spawn_traffic(traffic_count, vehicle, world_refs.get("traffic_lights", []))
+
+	if q > 0:
+		var peds := PedestrianManager.new()
+		add_child(peds)
+		peds.spawn_pedestrians(6 if q == 1 else 10)
 
 	mode_mgr = ModeManager.new()
 	add_child(mode_mgr)

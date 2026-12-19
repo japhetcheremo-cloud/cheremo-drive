@@ -95,4 +95,5 @@ func apply_state() -> void:
 
 	for rm in world_refs.get("road_mats", []):
 		if rm is StandardMaterial3D:
-			rm.roughness = 0.28 if w == 2 else 0.78
+			rm.roughness = 0.18 if w == 2 else 0.78
+			rm.metallic = 0.25 if w == 2 else 0.0

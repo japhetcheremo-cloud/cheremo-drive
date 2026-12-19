@@ -113,7 +113,29 @@ var base_vehicles: Dictionary = {
 		"accel_rating": 0.60,
 		"handling_rating": 0.58,
 		"braking_rating": 0.68,
-		"speed_rating": 0.62
+		"speed_rating": 0.62,
+		"friction_slip": 3.4
+	},
+	"truck": {
+		"id": "truck",
+		"name": "Cheremo Hauler",
+		"class": "Commercial Truck",
+		"price": 34000,
+		"description": "Heavy-duty urban cargo truck with high-torque diesel power, wide stance, and air-brake feel.",
+		"engine_force": 3100.0,
+		"max_speed_kmh": 132.0,
+		"brake_force": 88.0,
+		"max_steer": 0.38,
+		"mass": 3600.0,
+		"suspension_stiffness": 65.0,
+		"dimensions": Vector3(2.28, 0.92, 6.20),
+		"cabin_size": Vector3(2.14, 1.05, 1.65),
+		"wheel_radius": 0.46,
+		"accel_rating": 0.44,
+		"handling_rating": 0.45,
+		"braking_rating": 0.64,
+		"speed_rating": 0.50,
+		"friction_slip": 3.6
 	}
 }
 

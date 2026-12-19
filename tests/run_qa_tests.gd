@@ -44,7 +44,7 @@ func _run_all() -> void:
 	_assert(not adm.is_admin_authenticated, "Admin logout clears privileges")
 
 	# 3. Vehicle specs & upgrades
-	for vid in ["sedan", "suv", "sports", "pickup"]:
+	for vid in ["sedan", "suv", "sports", "pickup", "truck"]:
 		var spec: Dictionary = gm.get_vehicle_spec(vid)
 		_assert(float(spec["max_speed_kmh"]) > 100.0, "Vehicle spec valid for " + vid)
 

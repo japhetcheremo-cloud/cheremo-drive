@@ -23,19 +23,22 @@ func get_default_data() -> Dictionary:
 			"sedan": "#C81E28",
 			"suv": "#1E3A5F",
 			"sports": "#DC2630",
-			"pickup": "#2E353B"
+			"pickup": "#2E353B",
+			"truck": "#EAECEF"
 		},
 		"vehicle_upgrades": {
 			"sedan": {"engine": 0, "brakes": 0, "handling": 0},
 			"suv": {"engine": 0, "brakes": 0, "handling": 0},
 			"sports": {"engine": 0, "brakes": 0, "handling": 0},
-			"pickup": {"engine": 0, "brakes": 0, "handling": 0}
+			"pickup": {"engine": 0, "brakes": 0, "handling": 0},
+			"truck": {"engine": 0, "brakes": 0, "handling": 0}
 		},
 		"odometer_km": {
 			"sedan": 0.0,
 			"suv": 0.0,
 			"sports": 0.0,
-			"pickup": 0.0
+			"pickup": 0.0,
+			"truck": 0.0
 		},
 		"completed_challenges": [],
 		"achievements": [],

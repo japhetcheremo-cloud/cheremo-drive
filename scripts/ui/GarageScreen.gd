@@ -113,7 +113,7 @@ func _build_ui() -> void:
 	car_tabs.add_theme_constant_override("separation", 6)
 	left_v.add_child(car_tabs)
 
-	for vid in ["sedan", "suv", "sports", "pickup"]:
+	for vid in ["sedan", "suv", "sports", "pickup", "truck"]:
 		var spec := GameManager.get_vehicle_spec(vid)
 		var tb := Button.new()
 		tb.text = spec["class"].to_upper()
